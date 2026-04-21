@@ -1,0 +1,7 @@
+streamlit>=1.45,<2
+pandas>=2.2,<3
+requests>=2.32,<3
+beautifulsoup4>=4.12,<5
+camelot-py[pdf]==1.0.9
+pypdf>=3.17,<4
+opencv-python-headless>=4.10,<5
